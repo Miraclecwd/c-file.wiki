@@ -10,6 +10,7 @@ nounitbuf //回到正常的缓冲方式
 cin.tie()//返回指向输出流的指针  x.tie(&O)将流x关联到输出流O
 ifstream //从一个文件读取数据
 ofstream //...
+####文件模式
 
 
 
