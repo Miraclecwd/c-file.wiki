@@ -70,6 +70,10 @@ assign（）不适用于关联容器和array
 assign允许不同类型的对象容器赋值
 names.assign(10，“hi”)
 
+swap()交换两个相同类型的容器的内容
+尽量使用非成员函数的swap（）
+
+array和forward_list不支持push_back()
 
 
 
