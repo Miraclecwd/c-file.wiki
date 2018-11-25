@@ -79,8 +79,9 @@ resize()改变容器大小,array不支持
 `c.shrink_to_fit();//将capacity()减少到size()大小
 c.capacity()//返回 不重新分配空间的话c可以保存多少元素
 c.reserve(n)//分配至少能容纳n个元素的内存`
-
-
+string的substr是字符截取
+to_string()//转化为字符串
+stod（）//字符串转化为浮点数
 
 
 
